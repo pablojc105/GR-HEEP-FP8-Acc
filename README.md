@@ -1,6 +1,6 @@
 # GR-HEEP — Integración de Coprocesador de Suma/Resta FP8 (CV-X-IF)
 
-[English version](#english-version)
+[🇬🇧 English](#english-version) · 🇪🇸 Español
 
 Este repositorio contiene el fork de **[GR-HEEP](https://github.com/x-heep/GR-HEEP)** (basado en la plataforma RISC-V abierta **X-HEEP**) adaptado para integrar y validar un coprocesador hardware de adición y sustracción en formato **FP8** (`E4M3` y `E5M2`) mediante la interfaz estandarizada **CORE-V eXtension Interface (CV-X-IF)**.
 
@@ -75,6 +75,8 @@ static inline uint32_t xfp8e5m2(uint32_t a, uint32_t b) {
 ```
 
 ## English version
+
+🇬🇧 English · [🇪🇸 Español](#gr-heep--integración-de-coprocesador-de-sumaresta-fp8-cv-x-if)
 
 This repository contains a fork of **[GR-HEEP](https://github.com/x-heep/GR-HEEP)** (based on the open-source RISC-V platform **X-HEEP**), adapted to integrate and validate an **FP8** (`E4M3` and `E5M2`) hardware addition and subtraction coprocessor through the standardized **CORE-V eXtension Interface (CV-X-IF)**.
 
