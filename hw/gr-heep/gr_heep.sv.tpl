@@ -166,6 +166,21 @@ module gr_heep (
     .init_no    () // unused
   );
 
+  xif_copro #(
+  .XLEN(32),
+  .INPUT_BUFFER_DEPTH(1),
+  .FORWARDING(1)
+  ) xif_copro_i (
+  .clk_i (clk_i),
+  .rst_ni(rst_nin_sync),
+  .xif_compressed_if  (ext_xif.coproc_compressed),
+  .xif_issue_if       (ext_xif.coproc_issue),
+  .xif_commit_if      (ext_xif.coproc_commit),
+  .xif_mem_if         (ext_xif.coproc_mem),
+  .xif_mem_result_if  (ext_xif.coproc_mem_result),
+  .xif_result_if      (ext_xif.coproc_result)
+  );
+
   // CORE-V-MINI-MCU (microcontroller)
   // ---------------------------------
   core_v_mini_mcu #(
